@@ -1,0 +1,33 @@
+# Binaries for the current project
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+
+# Compiled binaries for the current project
+# The default output name for a Go binary is the directory name
+# containing the main package.
+# For example, if your project root is 'my-app' and contains main.go,
+# the binary will likely be named 'my-app' (or 'my-app.exe' on Windows).
+# Adapt this to your project's specific binary names if different.
+/<your-project-binary-name>
+
+
+# Dependency caches
+vendor/
+go.mod.sum # If you are using go modules, this file is generally tracked, but some might choose to ignore it if they are regenerating it frequently.
+
+# Test caches
+_test/
+
+# Editor/IDE specific files
+.idea/ # IntelliJ IDEA
+.vscode/ # VS Code
+*.iml # IntelliJ IDEA
+.DS_Store # macOS specific
+Thumbs.db # Windows specific
+
+# ENV VARIABLES
+.env
+.env.*.local
