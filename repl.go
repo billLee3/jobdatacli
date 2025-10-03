@@ -74,11 +74,11 @@ func getCommands() map[string]cliCommand {
 			usagelimit:  "Unlimited",
 			callback:    commandExit,
 		},
-		"searchMuse": {
+		"search": {
 			name:        "search muse api (category, location)",
 			description: "Searches for jobs in the Muse API",
 			usagelimit:  "500 times per hour",
-			callback:    commandHelp,
+			callback:    commandSearchMuse,
 		},
 	}
 }
